@@ -1,0 +1,258 @@
+*{
+    padding:0;
+    margin:0;
+    box-sizing:border-box;
+}
+.main{
+     height:100vh; 
+     width: 100%;  
+     background-color:blueviolet;
+     background-image:url("bgimage.webp");
+    
+
+}
+.heading{
+    color:aliceblue;
+    font-size:50px;
+    font-weight:600;
+
+}
+.navbar{
+    display:flex;
+    
+}
+.menulist{
+    margin-left:40x;
+}
+.menulist ul{
+    margin-left:0px;
+    display:flex;
+    margin-top:20px;
+    align-items:center;
+
+    
+}
+.menulist li{
+    list-style:none;
+    font-size:20px;
+    font-weight:400;
+    color:black;
+    background-color:blue;
+    text-align:center;
+    margin-left:40px;
+    padding:10px;
+    border-radius:25px;
+    border:2px solid white;
+}
+.menulist a{
+    text-decoration:none;
+    font-weight:900;
+    color:black;
+    padding:10px;
+    font-size:20px;
+    
+}
+a:hover{
+    color:green;
+    
+    /* border:2px solid black;  */
+    border-radius:35px;
+    /* padding:20px; */
+    
+}
+h1:hover{
+    color:orange;
+    font-size:100px;
+}
+li:hover{
+    background-color:orange;
+}
+.buttonbox{
+    height:50px;
+    width:150px;
+    background-color:grey;
+    
+    border:none;
+    font-size:20px;
+
+}
+    
+
+.inputbox{
+    height:50px;
+    width:200px;
+    border-top-left-radius: 5px;
+    border-bottom-left-radius: 5px;
+    background:transparent;
+    
+    /* border-right:none; */
+    margin-left:0px;
+    font-size:20px;
+    color:black;
+    text-align:center;
+
+   
+
+}
+.searchbox{
+    width:300px;
+    margin-left:50px;
+    height:50px;
+    display:flex;
+    margin-top:15px;
+
+}
+.buttonbox{
+    height:50px;
+    width:100px;
+    border-bottom-right-radius: 5px;
+    border-top-right-radius:5px;
+    background-color:orange;
+    border:2px solid grey;
+    
+}
+.anchorclass{
+    color:white;
+    text-decoration:none;
+    
+}
+.headingbox{
+    color:black;
+    font-size:50px;
+    
+}
+.spanbox{
+
+    color:orange;
+    font-size:50px;
+}
+.parabox{
+    color:blue;
+    font-size:20px;
+    font-weight:600;
+}
+.buttonbox2{
+    height:50px;
+    width:200px;
+    background-color:orange;
+    color:black;
+    font-size:20px;
+    position:absolute;
+    bottom:100px;
+
+
+}
+.anchorclass2{
+    color:black;
+    font-size:20px;
+    text-decoration:none;
+    font-weight:400;
+    font-size:32px;
+    
+}
+
+.content{
+    display:flex;
+    flex-direction:column;
+
+}
+
+.formbox{
+    position:absolute;
+    right:100px;
+    bottom:10px;
+    background-color:grey;
+    display:flex;
+    flex-direction:column;
+    padding:20px;
+}
+.h2box{
+    font-size:32px;
+    font-weight:bold;
+    text-align:center;
+    line-height:50px;
+
+}
+.inputboxemail{
+    height:40px;
+    width:300px;
+    background-color:transparent;
+    border-bottom:2px solid orangered;
+    margin-top:20px;
+    border:none;
+    border-bottom:2px solid orangered;
+    
+}
+.inputboxtext{
+    height:40px;
+    width:300px;
+    
+    margin-top:20px;
+    border:none;
+    background-color:transparent;
+    border-bottom:3px solid rgb(255, 102, 0);
+}
+::placeholder{
+    color:black;
+    font-size:20px;
+    
+}
+.buttonbox2{
+border:none;
+border-radius:20px;
+}
+.buttonbox3{
+    border:none;
+    border-radius:20px;
+    color:black;
+    font-size:20px;
+}
+.parabox2{
+    color:black;
+    font-size:20px;
+    font-weight:200;
+    margin-top:70px;
+    
+
+    
+}
+.parabox3{
+    color:blue;
+    font-size:20px;
+    margin-top:10px;
+    margin-bottom:10px;
+
+}
+.anchor3{
+    text-decoration:none;
+    font-size:30px;
+    font-weight:500;
+    
+
+}
+.para3{
+    margin-top:20px;
+    font-size:20px;
+    color:black;
+    font-weight:400;
+
+}
+.buttonbox4{
+    height:50px;
+    width:200px;
+    border-radius:20px;
+    border:none;
+    margin-top:10px;
+}
+.anchorclass{
+    font-size:20px;
+    font-weight:900;
+    color:red;
+    
+}
+.anchorclass3{
+    font-weight:900;
+    font-size:32px;
+    color:black;
+
+}
